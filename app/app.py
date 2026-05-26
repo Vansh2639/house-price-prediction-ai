@@ -10,7 +10,7 @@ st.set_page_config(
 )
 
 # Load model
-model = joblib.load('house_price_model.pkl')
+model = joblib.load('app/house_price_model.pkl')
 
 # Title
 st.markdown(
